@@ -1,0 +1,54 @@
+# TechX 出海实验室
+
+> 出海干货 · 只写能落地的
+
+把出海这件事拆开讲清楚：选品、独立站、投放、B2B 获客、AI 自动化、合规物流，以及踩过的坑。
+
+站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 44 篇文章，按发布日期倒序。
+
+## 文章
+
+- [案例 01｜Hotmail：一封邮件就是一条广告位](https://novaxtra.cn/p/case-01-hotmail-signature-viral-loop/): 没有预算的免费邮箱，靠每封邮件底部的签名链接完成病毒传播——增长黑客的第一个教科书案例。
+- [案例 02｜Dropbox：一条邀请链接如何做出 39 倍增长](https://novaxtra.cn/p/case-02-dropbox-referral-loop/): 不是广告也不是地推，而是「你邀请、我送空间」的双向奖励——把推荐循环做成产品的一部分。
+- [案例 03｜PayPal：借 eBay 的流量池点爆双边市场](https://novaxtra.cn/p/case-03-paypal-ebay-parasitic-growth/): 注册就送 10 美元、推荐再送 10 美元——PayPal 用现金补贴跨过网络效应的临界点，再把 eBay 的流量变成自己的入口。
+- [案例 04｜YouTube：把播放器变成分发渠道](https://novaxtra.cn/p/case-04-youtube-embed-viral-loop/): 一段可复制的嵌入代码，让每个博主都成了 YouTube 的推广员——内容型产品的增长，藏在生产者的发布流程里。
+- [案例 05｜Airbnb：借 Craigslist 的流量池完成冷启动](https://novaxtra.cn/p/case-05-airbnb-craigslist-cold-start/): 没有房源就没有客人，没有客人就没有房东——Airbnb 的解法不是砸钱，而是把房源同步到别人已有的流量池。
+- [案例 06｜Uber：每个城市都是一个独立的生意](https://novaxtra.cn/p/case-06-uber-city-unit-economics/): 全球扩张的真相是几百次城市级冷启动——把单元经济模型算清楚，才知道哪个城市该加码、哪个该撤。
+- [案例 07｜Slack：先拿下三个人，再拿下三万人的公司](https://novaxtra.cn/p/case-07-slack-team-first-plg/): 企业软件不靠销售敲门，而是让一个小团队先用起来——团队级邀请机制让产品自己穿透组织。
+- [案例 08｜Figma：把协作和社区做成增长飞轮](https://novaxtra.cn/p/case-08-figma-collaborative-plg/): 浏览器里多人同时改一张图，免费团队版加模板社区——Figma 证明了协作本身就是最好的获客渠道。
+- [案例 09｜Duolingo：留存做对了，买量才有意义](https://novaxtra.cn/p/case-09-duolingo-retention-ab-testing/): 连胜、经验值、排行榜背后是一整套实验流水线——语言学习平台的增长，核心不是拉新而是让人明天还回来。
+- [案例 10｜Shopify：商户成功才是平台增长飞轮](https://novaxtra.cn/p/case-10-shopify-merchant-success-flywheel/): 不做流量垄断者，而是帮商户自己带流量——应用商店、主题市场和支付物流，把商户成功变成平台护城河。
+- [案例 11｜TikTok：先买一个内容池，再谈算法分发](https://novaxtra.cn/p/case-11-tiktok-algorithm-global-cold-start/): 进入海外市场时没有用户也没有内容——TikTok 用并购拿到现成内容池作为起点，再用算法把内容供给和消费接成飞轮。
+- [案例 12｜SHEIN：供应链就是增长引擎](https://novaxtra.cn/p/case-12-shein-supply-chain-growth-flywheel/): 小单快反让「测款」成本极低，社交内容让流量几乎免费——快时尚出海的核心竞争力，其实是一套增长飞轮。
+- [案例 13｜Temu：全托管加补贴，能买来多长久的增长？](https://novaxtra.cn/p/case-13-temu-full-managed-subsidy-growth/): 新平台一边要用户一边要商家，全托管降低供给门槛、补贴降低需求门槛——但补贴退坡后的留存才是真考题。
+- [案例 14｜Anker：从平台卖家到品牌，口碑才是增长资产](https://novaxtra.cn/p/case-14-anker-brand-flywheel-from-seller/): 不靠低价厮杀，而是用评论数据反推产品迭代、从平台向品牌独立站迁移——中国跨境品牌化的经典样本。
+- [案例 15｜HubSpot：免费工具加内容，B2B 获客的另一条路](https://novaxtra.cn/p/case-15-hubspot-inbound-content-flywheel/): 不打断客户，而是让客户主动找上门——一个免费测分工具、一套内容体系，撑起了 inbound marketing 的增长飞轮。
+- [案例 16｜Zoom：一个链接带来的爆发增长，和它的信任危机](https://novaxtra.cn/p/case-16-zoom-product-virus-and-trust-crisis/): 免费版加「点链接就能入会」把非用户变成用户，但增长快过信任建设时，病毒循环也会反噬。
+- [案例 17｜Canva：模板是增长杠杆，分享是分发渠道](https://novaxtra.cn/p/case-17-canva-template-sharing-flywheel/): 让不会设计的人也能做出好看的图，再让作品自带分享属性——freemium 加模板社区把非用户变成传播者。
+- [案例 18｜Notion：空白页是转化率杀手，模板才是入口](https://novaxtra.cn/p/case-18-notion-template-community-growth/): 功能强大的 All-in-one 工具反而不知从何下手——Notion 用模板社区和达人演示，把复杂产品变成了「拿来就能用」。
+- [案例 19｜Spotify：每周给你一个回来的理由](https://novaxtra.cn/p/case-19-spotify-discover-weekly-retention/): Discover Weekly 不是功能点缀，而是留存基础设施；Wrapped 把用户数据变成可分享的社交内容，增长于是自己发生。
+- [案例 20｜GitHub：开发者的个人账号，就是最好的获客入口](https://novaxtra.cn/p/case-20-github-developer-network-flywheel/): 免费公共仓库 + 协作机制 + 开源沉淀，让每个开发者的日常使用都变成一次产品传播——最难复制的护城河是社区。
+- [AI 自动化别一上来就搭系统，先找那 20 分钟](https://novaxtra.cn/p/ai-automation-checklist/): 判断一件事该不该自动化，只需要三个数字：频率、单次耗时、判断是否可标准化。算完再动手。
+- [精读 01｜增长黑客到底是个什么岗位](https://novaxtra.cn/p/growth-01-growth-hacker-origin-sean-ellis/): Sean Ellis 提出增长黑客的前提是已经有 PMF：要找的不是品牌市场，而是只盯增长的人。
+- [精读 02｜增长率才是唯一的方向盘](https://novaxtra.cn/p/growth-02-growth-rate-compass-paul-graham/): Paul Graham：创业公司的定义就是快速增长，「每月新增 100」不是率，是下降的增长率。
+- [精读 03｜冷启动必须做不能规模化的事](https://novaxtra.cn/p/growth-03-do-things-dont-scale/): 用户不会自己来：手动招募、亲自上门，先用不可规模化的动作找到最热情的那一类人。
+- [精读 04｜AARRR 五段漏斗，先修最漏的那段](https://novaxtra.cn/p/growth-04-aarrr-pirate-metrics/): 把用户生命周期拆成获客、激活、留存、推荐、收入五段，用转化率找瓶颈，而不是凭感觉加投放。
+- [精读 05｜所有渠道都会越来越差](https://novaxtra.cn/p/growth-05-shitty-clickthroughs/): Andrew Chen：渠道效果必然衰减，早期 CPA 不能线性外推，模型里要给恶化留余量。
+- [精读 06｜唯一重要的是产品市场匹配](https://novaxtra.cn/p/growth-06-only-thing-that-matters-pmf/): Marc Andreessen：团队、产品、市场三者里市场最被低估；没到 PMF 时，所有优化都是白做。
+- [精读 07｜40% 测试：测依赖，不测喜欢](https://novaxtra.cn/p/growth-07-sean-ellis-40-test/): 问「如果明天用不了会怎样」，≥40% 回答非常失望才算有 PMF 信号；只问激活用户。
+- [精读 08｜把 PMF 变成一个能提分的引擎](https://novaxtra.cn/p/growth-08-superhuman-pmf-engine/): Superhuman 用四问问卷 + 路线图对半分，三个季度把 PMF 分数从 22% 推到 58%。
+- [精读 09｜漏斗是漏的，循环是复利的](https://novaxtra.cn/p/growth-09-growth-loops-vs-funnels/): Reforge：把增长设计成「产出再投入」的自增强闭环，每一轮都要能喂出下一轮。
+- [精读 10｜留存是那个沉默的杀手](https://novaxtra.cn/p/growth-10-retention-silent-killer/): Reforge：留存曲线走不走平，比任何首日数据都重要；等收入掉下来才发现已经晚了。
+- [精读 11｜所有公司共用一个增长飞轮](https://novaxtra.cn/p/growth-11-universal-growth-loop/): Brian Balfour：增长换来资源，资源解决更大问题，再产出增长；反过来也会负向复利。
+- [精读 12｜别被单一北极星指标骗了](https://novaxtra.cn/p/growth-12-north-star-metric-trap/): Brian Balfour：指标是生态系统不是记分牌，输出指标滞后，要盯可操作的输入指标。
+- [精读 13｜你庆祝什么，团队就优化什么](https://novaxtra.cn/p/growth-13-meaningless-growth-wheel/): Brian Balfour：注册数、下载量这类虚荣指标会形成自我强化的轮子，把团队带偏。
+- [精读 14｜渠道和商业模式不匹配，再努力也白搭](https://novaxtra.cn/p/growth-14-channel-model-fit/): Brian Balfour：很多增长卡住不是 LTV:CAC 没调好，而是这个渠道根本养不起你的客单价。
+- [精读 15｜先算天花板，再谈努力](https://novaxtra.cn/p/growth-15-model-market-fit-threshold/): Brian Balfour：PMF 只是入场券，市场 × 客单 × 可拿份额才决定你能长到多大。
+- [精读 16｜发布不是那一天，是一套动作](https://novaxtra.cn/p/growth-16-launch-for-growth/): Brian Balfour：把发布拆成预热、分批放量、回收反馈、二次传播，才能反复提取增长。
+- [精读 17｜AI 能把产量拉满，但拉不出循环](https://novaxtra.cn/p/growth-17-ai-content-growth-loop/): Brian Balfour 拆解 LinkedIn 的 AI 内容循环：低成本供给 + 分发入口 + 回流，缺一不可。
+- [精读 18｜先验证假设，再写商业计划](https://novaxtra.cn/p/growth-18-lean-startup-loop/): HBR 精益创业：把「按计划执行」换成构建-测量-学习循环，用可核算的指标判断进展。
+- [精读 19｜增长黑客是一套流程，不是技巧清单](https://novaxtra.cn/p/growth-19-growth-hacking-map/): Neil Patel 的全景入门：产品、渠道、数据、实验四块一起转，每个动作都要可测量可复制。
+- [精读 20｜13 条原则里，最影响增长的是这两条](https://novaxtra.cn/p/growth-20-startups-in-13-sentences/): Paul Graham：宁可少数人深爱，也别让多数人觉得还行；你衡量什么，就会变成什么。
+- [B2B 线索清洗，从名单到能发的第一封邮件](https://novaxtra.cn/p/b2b-lead-cleaning/): 一千条进口商名单不等于一千个客户。四步清洗把重复、经销商、无效联系方式全部挡在触达之前。
+- [选品别靠感觉，用一张 DPI 打分表](https://novaxtra.cn/p/dpi-product-scoring/): 五个维度、每个 0–10 分，把「这个品能不能做」从拍脑袋变成一张能复盘的打分表。
+- [出海起步，先做 PMF 验证再谈投放](https://novaxtra.cn/p/pmf-before-ads/): 预算烧在没验证的品上是最贵的学费。用三步最小验证，把「我觉得能卖」变成「数据说能卖」。
