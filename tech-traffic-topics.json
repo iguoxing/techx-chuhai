@@ -21,8 +21,8 @@
       "angle": "条目互相引用、消歧义页、分类页构成一张可被搜索引擎理解的图，长尾覆盖来自结构而非预算。",
       "seo_query": "内链结构 对 SEO 的作用",
       "geo_hook": "维基百科同时是 LLM 最重要的实体与事实来源，解释「结构化知识 → 被 AI 引用」的链路。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-02-wikipedia-internal-links/"
     },
     {
       "slug": "case-tech-03-stackoverflow-ugc-pages",

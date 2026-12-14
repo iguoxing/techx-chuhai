@@ -141,6 +141,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 
 ### 复盘与案例
 
+- **2026.12.14** [Wikipedia 内链结构：SEO 长尾覆盖样本](posts/2026-12-14-case-tech-02-wikipedia-internal-links.md) — 内链结构对 SEO 的作用是传递权重与主题；Wikipedia 用互链、消歧义页和分类页把长尾覆盖做成结构，而非预算。
 - **2026.12.13** [Zapier 程序化 SEO：几千个集成页吃下长尾](posts/2026-12-13-case-tech-01-zapier-programmatic-seo.md) — 程序化 SEO 的经典样本是 Zapier：把每对应用组合做成有真实差异的「X 连 Y」页，用页面矩阵吃下长尾搜索。
 - **2026.11.18** [出海起步，先做 PMF 验证再谈投放](posts/2026-11-18-pmf-before-ads.md) — 预算烧在没验证的品上是最贵的学费。用三步最小验证，把「我觉得能卖」变成「数据说能卖」。
 
@@ -190,7 +191,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 - **2026.11.22** [案例 19｜Spotify：每周给你一个回来的理由](posts/2026-11-22-case-19-spotify-discover-weekly-retention.md) — Discover Weekly 不是功能点缀，而是留存基础设施；Wrapped 把用户数据变成可分享的社交内容，增长于是自己…
 - **2026.11.22** [案例 20｜GitHub：开发者的个人账号，就是最好的获客入口](posts/2026-11-22-case-20-github-developer-network-flywheel.md) — 免费公共仓库 + 协作机制 + 开源沉淀，让每个开发者的日常使用都变成一次产品传播——最难复制的护城河是社区。
 
-> 共 45 篇 · 最近更新 2026.12.13 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
+> 共 46 篇 · 最近更新 2026.12.14 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
 <!-- POSTS:END -->
 
 ## 授权

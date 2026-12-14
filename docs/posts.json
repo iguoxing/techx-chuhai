@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-13T08:12:33",
-  "updated": "2026-12-13",
-  "total": 45,
+  "generated_at": "2026-12-14T08:47:36",
+  "updated": "2026-12-14",
+  "total": 46,
   "categories": [
     {
       "name": "选品与市场",
@@ -36,7 +36,7 @@
     },
     {
       "name": "复盘与案例",
-      "count": 2
+      "count": 3
     },
     {
       "name": "增长黑客",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 21
+      "count": 22
     },
     {
       "name": "精读笔记",
@@ -91,6 +91,14 @@
     {
       "name": "留存",
       "count": 3
+    },
+    {
+      "name": "GEO",
+      "count": 2
+    },
+    {
+      "name": "SEO",
+      "count": 2
     },
     {
       "name": "渠道",
@@ -137,15 +145,7 @@
       "count": 1
     },
     {
-      "name": "GEO",
-      "count": 1
-    },
-    {
       "name": "LTV",
-      "count": 1
-    },
-    {
-      "name": "SEO",
       "count": 1
     },
     {
@@ -158,6 +158,10 @@
     },
     {
       "name": "WhatsApp",
+      "count": 1
+    },
+    {
+      "name": "Wikipedia",
       "count": 1
     },
     {
@@ -178,6 +182,10 @@
     },
     {
       "name": "内容营销",
+      "count": 1
+    },
+    {
+      "name": "内链",
       "count": 1
     },
     {
@@ -286,6 +294,28 @@
     }
   ],
   "posts": [
+    {
+      "title": "Wikipedia 内链结构：SEO 长尾覆盖样本",
+      "date": "2026.12.14",
+      "date_iso": "2026-12-14",
+      "category": "复盘与案例",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "内链",
+        "Wikipedia"
+      ],
+      "summary": "内链结构对 SEO 的作用是传递权重与主题；Wikipedia 用互链、消歧义页和分类页把长尾覆盖做成结构，而非预算。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-02-wikipedia-internal-links/",
+      "reading_time": 9,
+      "word_count": 3056,
+      "filename": "2026-12-14-case-tech-02-wikipedia-internal-links.md",
+      "slug": "case-tech-02-wikipedia-internal-links"
+    },
     {
       "title": "Zapier 程序化 SEO：几千个集成页吃下长尾",
       "date": "2026.12.13",

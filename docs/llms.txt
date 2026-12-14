@@ -4,10 +4,11 @@
 
 把出海这件事拆开讲清楚：选品、独立站、投放、B2B 获客、AI 自动化、合规物流，以及踩过的坑。
 
-站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 45 篇文章，按发布日期倒序。
+站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 46 篇文章，按发布日期倒序。
 
 ## 文章
 
+- [Wikipedia 内链结构：SEO 长尾覆盖样本](https://novaxtra.cn/p/case-tech-02-wikipedia-internal-links/): 内链结构对 SEO 的作用是传递权重与主题；Wikipedia 用互链、消歧义页和分类页把长尾覆盖做成结构，而非预算。
 - [Zapier 程序化 SEO：几千个集成页吃下长尾](https://novaxtra.cn/p/case-tech-01-zapier-programmatic-seo/): 程序化 SEO 的经典样本是 Zapier：把每对应用组合做成有真实差异的「X 连 Y」页，用页面矩阵吃下长尾搜索。
 - [案例 01｜Hotmail：一封邮件就是一条广告位](https://novaxtra.cn/p/case-01-hotmail-signature-viral-loop/): 没有预算的免费邮箱，靠每封邮件底部的签名链接完成病毒传播——增长黑客的第一个教科书案例。
 - [案例 02｜Dropbox：一条邀请链接如何做出 39 倍增长](https://novaxtra.cn/p/case-02-dropbox-referral-loop/): 不是广告也不是地推，而是「你邀请、我送空间」的双向奖励——把推荐循环做成产品的一部分。
