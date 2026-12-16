@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-14T00:48:19",
-  "updated": "2026-12-14",
-  "total": 46,
+  "generated_at": "2026-12-16T13:07:24",
+  "updated": "2026-12-16",
+  "total": 47,
   "categories": [
     {
       "name": "选品与市场",
@@ -36,7 +36,7 @@
     },
     {
       "name": "复盘与案例",
-      "count": 3
+      "count": 4
     },
     {
       "name": "增长黑客",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 22
+      "count": 23
     },
     {
       "name": "精读笔记",
@@ -71,6 +71,14 @@
     {
       "name": "冷启动",
       "count": 4
+    },
+    {
+      "name": "GEO",
+      "count": 3
+    },
+    {
+      "name": "SEO",
+      "count": 3
     },
     {
       "name": "出海",
@@ -93,11 +101,7 @@
       "count": 3
     },
     {
-      "name": "GEO",
-      "count": 2
-    },
-    {
-      "name": "SEO",
+      "name": "UGC",
       "count": 2
     },
     {
@@ -153,7 +157,7 @@
       "count": 1
     },
     {
-      "name": "UGC",
+      "name": "Stack Overflow",
       "count": 1
     },
     {
@@ -294,6 +298,28 @@
     }
   ],
   "posts": [
+    {
+      "title": "Stack Overflow：UGC 内容 SEO 经典案例",
+      "date": "2026.12.16",
+      "date_iso": "2026-12-16",
+      "category": "复盘与案例",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "UGC",
+        "Stack Overflow"
+      ],
+      "summary": "Stack Overflow 是 UGC 内容 SEO 案例：一问一页对应一次搜索意图，投票与采纳答案让质量可判定。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-03-stackoverflow-ugc-pages/",
+      "reading_time": 9,
+      "word_count": 3002,
+      "filename": "2026-12-16-case-tech-03-stackoverflow-ugc-pages.md",
+      "slug": "case-tech-03-stackoverflow-ugc-pages"
+    },
     {
       "title": "Wikipedia 内链结构：SEO 长尾覆盖样本",
       "date": "2026.12.14",

@@ -32,8 +32,8 @@
       "angle": "一个问题页恰好对应一次搜索意图，标签页、投票、采纳答案让页面质量可判定。",
       "seo_query": "UGC 内容 SEO 案例",
       "geo_hook": "问答式结构（问题 → 被采纳的答案 → 依据）是 AI 答案引擎最易复用的格式。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-03-stackoverflow-ugc-pages/"
     },
     {
       "slug": "case-tech-04-wise-currency-pages",
