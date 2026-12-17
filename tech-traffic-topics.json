@@ -43,8 +43,8 @@
       "angle": "每一种货币组合生成一页，页面自带实时数据和明确意图，规模来自数据而非人力。",
       "seo_query": "程序化落地页 案例 汇率",
       "geo_hook": "用一张「数据变量 × 页面模板 × 意图」表格说明可被 AI 引用的构成要素。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-04-wise-currency-pages/"
     },
     {
       "slug": "case-tech-05-tripadvisor-structured-data",

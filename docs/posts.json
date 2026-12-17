@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-16T05:08:08",
-  "updated": "2026-12-16",
-  "total": 47,
+  "generated_at": "2026-12-17T14:24:28",
+  "updated": "2026-12-17",
+  "total": 48,
   "categories": [
     {
       "name": "选品与市场",
@@ -20,7 +20,7 @@
     },
     {
       "name": "流量与投放",
-      "count": 0
+      "count": 1
     },
     {
       "name": "B2B 获客",
@@ -54,11 +54,15 @@
     },
     {
       "name": "案例分析",
-      "count": 23
+      "count": 24
     },
     {
       "name": "精读笔记",
       "count": 20
+    },
+    {
+      "name": "GEO",
+      "count": 4
     },
     {
       "name": "PLG",
@@ -69,16 +73,12 @@
       "count": 4
     },
     {
-      "name": "冷启动",
+      "name": "SEO",
       "count": 4
     },
     {
-      "name": "GEO",
-      "count": 3
-    },
-    {
-      "name": "SEO",
-      "count": 3
+      "name": "冷启动",
+      "count": 4
     },
     {
       "name": "出海",
@@ -118,6 +118,10 @@
     },
     {
       "name": "社区",
+      "count": 2
+    },
+    {
+      "name": "程序化SEO",
       "count": 2
     },
     {
@@ -166,6 +170,10 @@
     },
     {
       "name": "Wikipedia",
+      "count": 1
+    },
+    {
+      "name": "Wise",
       "count": 1
     },
     {
@@ -269,10 +277,6 @@
       "count": 1
     },
     {
-      "name": "程序化SEO",
-      "count": 1
-    },
-    {
       "name": "算法推荐",
       "count": 1
     },
@@ -298,6 +302,28 @@
     }
   ],
   "posts": [
+    {
+      "title": "Wise 汇率页：程序化落地页 SEO 经典案例",
+      "date": "2026.12.17",
+      "date_iso": "2026-12-17",
+      "category": "流量与投放",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "程序化SEO",
+        "Wise"
+      ],
+      "summary": "Wise 是程序化落地页案例：每种货币对一页、自带实时汇率，用数据变量×页面模板吃下汇率长尾搜索。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-04-wise-currency-pages/",
+      "reading_time": 8,
+      "word_count": 2903,
+      "filename": "2026-12-17-case-tech-04-wise-currency-pages.md",
+      "slug": "case-tech-04-wise-currency-pages"
+    },
     {
       "title": "Stack Overflow：UGC 内容 SEO 经典案例",
       "date": "2026.12.16",
