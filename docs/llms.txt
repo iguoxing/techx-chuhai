@@ -4,10 +4,11 @@
 
 把出海这件事拆开讲清楚：选品、独立站、投放、B2B 获客、AI 自动化、合规物流，以及踩过的坑。
 
-站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 48 篇文章，按发布日期倒序。
+站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 49 篇文章，按发布日期倒序。
 
 ## 文章
 
+- [Tripadvisor 结构化数据：Schema 富摘要 SEO 案例](https://novaxtra.cn/p/case-tech-05-tripadvisor-structured-data/): Tripadvisor 是结构化数据 SEO 案例：用 Schema 标注评分、价格、地址，让点评页在搜索结果直接呈现。
 - [Wise 汇率页：程序化落地页 SEO 经典案例](https://novaxtra.cn/p/case-tech-04-wise-currency-pages/): Wise 是程序化落地页案例：每种货币对一页、自带实时汇率，用数据变量×页面模板吃下汇率长尾搜索。
 - [Stack Overflow：UGC 内容 SEO 经典案例](https://novaxtra.cn/p/case-tech-03-stackoverflow-ugc-pages/): Stack Overflow 是 UGC 内容 SEO 案例：一问一页对应一次搜索意图，投票与采纳答案让质量可判定。
 - [Wikipedia 内链结构：SEO 长尾覆盖样本](https://novaxtra.cn/p/case-tech-02-wikipedia-internal-links/): 内链结构对 SEO 的作用是传递权重与主题；Wikipedia 用互链、消歧义页和分类页把长尾覆盖做成结构，而非预算。

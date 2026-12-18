@@ -54,8 +54,8 @@
       "angle": "评分、价格、地址用 schema 标注，搜索结果里直接呈现关键信息，点击率来自标记而非文案。",
       "seo_query": "Schema 结构化数据 SEO 案例",
       "geo_hook": "结构化标注与 AI 抽取实体是同一套逻辑，说明「机器可读」为何同时服务 SEO 和 GEO。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-05-tripadvisor-structured-data/"
     },
     {
       "slug": "case-tech-06-zillow-zestimate-pages",
