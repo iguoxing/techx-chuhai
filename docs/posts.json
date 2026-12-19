@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-18T03:25:15",
-  "updated": "2026-12-18",
-  "total": 49,
+  "generated_at": "2026-12-19T20:22:39",
+  "updated": "2026-12-19",
+  "total": 50,
   "categories": [
     {
       "name": "选品与市场",
@@ -36,7 +36,7 @@
     },
     {
       "name": "复盘与案例",
-      "count": 5
+      "count": 6
     },
     {
       "name": "增长黑客",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 25
+      "count": 26
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 5
+      "count": 6
     },
     {
       "name": "SEO",
-      "count": 5
+      "count": 6
     },
     {
       "name": "PLG",
@@ -101,6 +101,10 @@
       "count": 3
     },
     {
+      "name": "程序化SEO",
+      "count": 3
+    },
+    {
       "name": "UGC",
       "count": 2
     },
@@ -118,10 +122,6 @@
     },
     {
       "name": "社区",
-      "count": 2
-    },
-    {
-      "name": "程序化SEO",
       "count": 2
     },
     {
@@ -186,6 +186,10 @@
     },
     {
       "name": "Zapier",
+      "count": 1
+    },
+    {
+      "name": "Zillow",
       "count": 1
     },
     {
@@ -269,6 +273,10 @@
       "count": 1
     },
     {
+      "name": "数据资产",
+      "count": 1
+    },
+    {
       "name": "数据驱动",
       "count": 1
     },
@@ -314,6 +322,29 @@
     }
   ],
   "posts": [
+    {
+      "title": "Zillow 估值页：数据驱动程序化 SEO 案例",
+      "date": "2026.12.19",
+      "date_iso": "2026-12-19",
+      "category": "复盘与案例",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "程序化SEO",
+        "数据资产",
+        "Zillow"
+      ],
+      "summary": "Zillow 是数据驱动程序化 SEO 案例：用 Zestimate 数据资产生成上亿房产页，护城河是数据而非内容团队。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-06-zillow-zestimate-pages/",
+      "reading_time": 9,
+      "word_count": 3047,
+      "filename": "2026-12-19-case-tech-06-zillow-zestimate-pages.md",
+      "slug": "case-tech-06-zillow-zestimate-pages"
+    },
     {
       "title": "Tripadvisor 结构化数据：Schema 富摘要 SEO 案例",
       "date": "2026.12.18",
