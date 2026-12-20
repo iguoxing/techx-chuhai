@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-19T12:27:24",
-  "updated": "2026-12-19",
-  "total": 50,
+  "generated_at": "2026-12-20T08:53:48",
+  "updated": "2026-12-20",
+  "total": 51,
   "categories": [
     {
       "name": "选品与市场",
@@ -20,7 +20,7 @@
     },
     {
       "name": "流量与投放",
-      "count": 1
+      "count": 2
     },
     {
       "name": "B2B 获客",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 26
+      "count": 27
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 6
+      "count": 7
     },
     {
       "name": "SEO",
-      "count": 6
+      "count": 7
     },
     {
       "name": "PLG",
@@ -153,6 +153,10 @@
       "count": 1
     },
     {
+      "name": "G2",
+      "count": 1
+    },
+    {
       "name": "LTV",
       "count": 1
     },
@@ -233,6 +237,10 @@
       "count": 1
     },
     {
+      "name": "商业意图",
+      "count": 1
+    },
+    {
       "name": "团队",
       "count": 1
     },
@@ -242,6 +250,10 @@
     },
     {
       "name": "实验",
+      "count": 1
+    },
+    {
+      "name": "对比页",
       "count": 1
     },
     {
@@ -322,6 +334,29 @@
     }
   ],
   "posts": [
+    {
+      "title": "G2 对比页：X vs Y 高意图词 SEO 案例",
+      "date": "2026.12.20",
+      "date_iso": "2026-12-20",
+      "category": "流量与投放",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "对比页",
+        "商业意图",
+        "G2"
+      ],
+      "summary": "G2 是 X vs Y 对比页 SEO 案例：把采购决策期的高意图词做成可核查的对比表格与明确结论，流量不大但转化极高。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-07-g2-comparison-pages/",
+      "reading_time": 9,
+      "word_count": 3123,
+      "filename": "2026-12-20-case-tech-07-g2-comparison-pages.md",
+      "slug": "case-tech-07-g2-comparison-pages"
+    },
     {
       "title": "Zillow 估值页：数据驱动程序化 SEO 案例",
       "date": "2026.12.19",
