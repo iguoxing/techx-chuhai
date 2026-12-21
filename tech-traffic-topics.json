@@ -87,8 +87,8 @@
       "angle": "定义页 + 交叉引用 + 主题集群，把「某某是什么意思」这类问题一次性占住。",
       "seo_query": "glossary 词库 SEO 案例",
       "geo_hook": "定义句是 LLM 最常逐字引用的内容，示范「一句话定义 + 边界 + 例子」写法。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-08-investopedia-glossary/"
     },
     {
       "slug": "case-tech-09-hubspot-website-grader",

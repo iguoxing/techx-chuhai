@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-20T00:55:02",
-  "updated": "2026-12-20",
-  "total": 51,
+  "generated_at": "2026-12-21T14:04:17",
+  "updated": "2026-12-21",
+  "total": 52,
   "categories": [
     {
       "name": "选品与市场",
@@ -36,7 +36,7 @@
     },
     {
       "name": "复盘与案例",
-      "count": 6
+      "count": 7
     },
     {
       "name": "增长黑客",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 27
+      "count": 28
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 7
+      "count": 8
     },
     {
       "name": "SEO",
-      "count": 7
+      "count": 8
     },
     {
       "name": "PLG",
@@ -157,6 +157,10 @@
       "count": 1
     },
     {
+      "name": "Investopedia",
+      "count": 1
+    },
+    {
       "name": "LTV",
       "count": 1
     },
@@ -198,6 +202,10 @@
     },
     {
       "name": "freemium",
+      "count": 1
+    },
+    {
+      "name": "主题集群",
       "count": 1
     },
     {
@@ -249,6 +257,10 @@
       "count": 1
     },
     {
+      "name": "定义页",
+      "count": 1
+    },
+    {
       "name": "实验",
       "count": 1
     },
@@ -293,6 +305,10 @@
       "count": 1
     },
     {
+      "name": "术语词库",
+      "count": 1
+    },
+    {
       "name": "海关数据",
       "count": 1
     },
@@ -334,6 +350,30 @@
     }
   ],
   "posts": [
+    {
+      "title": "Investopedia：术语词库 SEO 案例",
+      "date": "2026.12.21",
+      "date_iso": "2026-12-21",
+      "category": "复盘与案例",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "术语词库",
+        "定义页",
+        "主题集群",
+        "Investopedia"
+      ],
+      "summary": "Investopedia 是术语词库 SEO 案例：用定义页、内链与主题集群，把「是什么意思」的长尾搜索一次占住。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-08-investopedia-glossary/",
+      "reading_time": 9,
+      "word_count": 3283,
+      "filename": "2026-12-21-case-tech-08-investopedia-glossary.md",
+      "slug": "case-tech-08-investopedia-glossary"
+    },
     {
       "title": "G2 对比页：X vs Y 高意图词 SEO 案例",
       "date": "2026.12.20",
