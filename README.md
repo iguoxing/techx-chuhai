@@ -133,6 +133,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 
 ### 流量与投放
 
+- **2026.12.22** [HubSpot Website Grader：免费工具引流 SEO 案例](posts/2026-12-22-case-tech-09-hubspot-website-grader.md) — Website Grader 是免费工具引流案例：输入网址即得带数值的诊断报告，让工具页被搜索、被外链、被反复回访。
 - **2026.12.20** [G2 对比页：X vs Y 高意图词 SEO 案例](posts/2026-12-20-case-tech-07-g2-comparison-pages.md) — G2 是 X vs Y 对比页 SEO 案例：把采购决策期的高意图词做成可核查的对比表格与明确结论，流量不大但转化极高。
 - **2026.12.17** [Wise 汇率页：程序化落地页 SEO 经典案例](posts/2026-12-17-case-tech-04-wise-currency-pages.md) — Wise 是程序化落地页案例：每种货币对一页、自带实时汇率，用数据变量×页面模板吃下汇率长尾搜索。
 
@@ -200,7 +201,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 - **2026.11.22** [案例 19｜Spotify：每周给你一个回来的理由](posts/2026-11-22-case-19-spotify-discover-weekly-retention.md) — Discover Weekly 不是功能点缀，而是留存基础设施；Wrapped 把用户数据变成可分享的社交内容，增长于是自己…
 - **2026.11.22** [案例 20｜GitHub：开发者的个人账号，就是最好的获客入口](posts/2026-11-22-case-20-github-developer-network-flywheel.md) — 免费公共仓库 + 协作机制 + 开源沉淀，让每个开发者的日常使用都变成一次产品传播——最难复制的护城河是社区。
 
-> 共 52 篇 · 最近更新 2026.12.21 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
+> 共 53 篇 · 最近更新 2026.12.22 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
 <!-- POSTS:END -->
 
 ## 授权
