@@ -147,6 +147,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 
 ### 复盘与案例
 
+- **2026.12.24** [Moz 与 Ahrefs：免费查询页 SEO 获客案例](posts/2026-12-24-case-tech-10-moz-ahrefs-free-tools.md) — Moz 与 Ahrefs 是免费查询页获客案例：开放一小部分自有外链数据，让查询页成为搜索入口、产品试用与外链磁石。
 - **2026.12.21** [Investopedia：术语词库 SEO 案例](posts/2026-12-21-case-tech-08-investopedia-glossary.md) — Investopedia 是术语词库 SEO 案例：用定义页、内链与主题集群，把「是什么意思」的长尾搜索一次占住。
 - **2026.12.19** [Zillow 估值页：数据驱动程序化 SEO 案例](posts/2026-12-19-case-tech-06-zillow-zestimate-pages.md) — Zillow 是数据驱动程序化 SEO 案例：用 Zestimate 数据资产生成上亿房产页，护城河是数据而非内容团队。
 - **2026.12.18** [Tripadvisor 结构化数据：Schema 富摘要 SEO 案例](posts/2026-12-18-case-tech-05-tripadvisor-structured-data.md) — Tripadvisor 是结构化数据 SEO 案例：用 Schema 标注评分、价格、地址，让点评页在搜索结果直接呈现。
@@ -201,7 +202,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 - **2026.11.22** [案例 19｜Spotify：每周给你一个回来的理由](posts/2026-11-22-case-19-spotify-discover-weekly-retention.md) — Discover Weekly 不是功能点缀，而是留存基础设施；Wrapped 把用户数据变成可分享的社交内容，增长于是自己…
 - **2026.11.22** [案例 20｜GitHub：开发者的个人账号，就是最好的获客入口](posts/2026-11-22-case-20-github-developer-network-flywheel.md) — 免费公共仓库 + 协作机制 + 开源沉淀，让每个开发者的日常使用都变成一次产品传播——最难复制的护城河是社区。
 
-> 共 53 篇 · 最近更新 2026.12.22 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
+> 共 54 篇 · 最近更新 2026.12.24 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
 <!-- POSTS:END -->
 
 ## 授权
