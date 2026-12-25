@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-24T05:35:33",
-  "updated": "2026-12-24",
-  "total": 54,
+  "generated_at": "2026-12-25T08:43:05",
+  "updated": "2026-12-25",
+  "total": 55,
   "categories": [
     {
       "name": "选品与市场",
@@ -36,7 +36,7 @@
     },
     {
       "name": "复盘与案例",
-      "count": 8
+      "count": 9
     },
     {
       "name": "增长黑客",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 30
+      "count": 31
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 10
+      "count": 11
     },
     {
       "name": "SEO",
-      "count": 10
+      "count": 11
     },
     {
       "name": "PLG",
@@ -79,6 +79,10 @@
     {
       "name": "冷启动",
       "count": 4
+    },
+    {
+      "name": "UGC",
+      "count": 3
     },
     {
       "name": "出海",
@@ -103,10 +107,6 @@
     {
       "name": "程序化SEO",
       "count": 3
-    },
-    {
-      "name": "UGC",
-      "count": 2
     },
     {
       "name": "免费工具",
@@ -149,6 +149,10 @@
       "count": 1
     },
     {
+      "name": "AI引用",
+      "count": 1
+    },
+    {
       "name": "Ahrefs",
       "count": 1
     },
@@ -178,6 +182,10 @@
     },
     {
       "name": "Moz",
+      "count": 1
+    },
+    {
+      "name": "Reddit",
       "count": 1
     },
     {
@@ -374,6 +382,29 @@
     }
   ],
   "posts": [
+    {
+      "title": "Reddit 被 AI 引用：UGC 长尾 GEO 案例",
+      "date": "2026.12.25",
+      "date_iso": "2026-12-25",
+      "category": "复盘与案例",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "Reddit",
+        "UGC",
+        "AI引用"
+      ],
+      "summary": "Reddit 被 AI 引用靠 GEO：第一手经验、明确观点与可定位问答结构，让 UGC 讨论串成为答案引擎首选来源。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-11-reddit-ugc-and-ai-citation/",
+      "reading_time": 10,
+      "word_count": 3673,
+      "filename": "2026-12-25-case-tech-11-reddit-ugc-and-ai-citation.md",
+      "slug": "case-tech-11-reddit-ugc-and-ai-citation"
+    },
     {
       "title": "Moz 与 Ahrefs：免费查询页 SEO 获客案例",
       "date": "2026.12.24",
