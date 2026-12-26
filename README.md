@@ -159,6 +159,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 
 ### 增长黑客
 
+- **2026.12.26** [Quora：问答内容被 AI 引用的 GEO 案例](posts/2026-12-26-case-tech-12-quora-qa-structured-content.md) — Quora 问答内容被 AI 引用，靠一问一页、答案排序与可核查依据；把「问题—答案—依据」迁到独立站即 GEO 清单。
 - **2026.11.21** [精读 01｜增长黑客到底是个什么岗位](posts/2026-11-21-growth-01-growth-hacker-origin-sean-ellis.md) — Sean Ellis 提出增长黑客的前提是已经有 PMF：要找的不是品牌市场，而是只盯增长的人。
 - **2026.11.21** [精读 02｜增长率才是唯一的方向盘](posts/2026-11-21-growth-02-growth-rate-compass-paul-graham.md) — Paul Graham：创业公司的定义就是快速增长，「每月新增 100」不是率，是下降的增长率。
 - **2026.11.21** [精读 03｜冷启动必须做不能规模化的事](posts/2026-11-21-growth-03-do-things-dont-scale.md) — 用户不会自己来：手动招募、亲自上门，先用不可规模化的动作找到最热情的那一类人。
@@ -203,7 +204,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 - **2026.11.22** [案例 19｜Spotify：每周给你一个回来的理由](posts/2026-11-22-case-19-spotify-discover-weekly-retention.md) — Discover Weekly 不是功能点缀，而是留存基础设施；Wrapped 把用户数据变成可分享的社交内容，增长于是自己…
 - **2026.11.22** [案例 20｜GitHub：开发者的个人账号，就是最好的获客入口](posts/2026-11-22-case-20-github-developer-network-flywheel.md) — 免费公共仓库 + 协作机制 + 开源沉淀，让每个开发者的日常使用都变成一次产品传播——最难复制的护城河是社区。
 
-> 共 55 篇 · 最近更新 2026.12.25 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
+> 共 56 篇 · 最近更新 2026.12.26 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
 <!-- POSTS:END -->
 
 ## 授权

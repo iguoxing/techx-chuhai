@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-25T00:44:24",
-  "updated": "2026-12-25",
-  "total": 55,
+  "generated_at": "2026-12-26T21:14:19",
+  "updated": "2026-12-26",
+  "total": 56,
   "categories": [
     {
       "name": "选品与市场",
@@ -40,7 +40,7 @@
     },
     {
       "name": "增长黑客",
-      "count": 20
+      "count": 21
     },
     {
       "name": "MBA案例",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 31
+      "count": 32
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 11
+      "count": 12
     },
     {
       "name": "SEO",
-      "count": 11
+      "count": 12
     },
     {
       "name": "PLG",
@@ -182,6 +182,10 @@
     },
     {
       "name": "Moz",
+      "count": 1
+    },
+    {
+      "name": "Quora",
       "count": 1
     },
     {
@@ -353,6 +357,10 @@
       "count": 1
     },
     {
+      "name": "答案引擎",
+      "count": 1
+    },
+    {
       "name": "算法推荐",
       "count": 1
     },
@@ -379,9 +387,36 @@
     {
       "name": "邮件",
       "count": 1
+    },
+    {
+      "name": "问答结构",
+      "count": 1
     }
   ],
   "posts": [
+    {
+      "title": "Quora：问答内容被 AI 引用的 GEO 案例",
+      "date": "2026.12.26",
+      "date_iso": "2026-12-26",
+      "category": "增长黑客",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "Quora",
+        "问答结构",
+        "答案引擎"
+      ],
+      "summary": "Quora 问答内容被 AI 引用，靠一问一页、答案排序与可核查依据；把「问题—答案—依据」迁到独立站即 GEO 清单。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-12-quora-qa-structured-content/",
+      "reading_time": 10,
+      "word_count": 3380,
+      "filename": "2026-12-26-case-tech-12-quora-qa-structured-content.md",
+      "slug": "case-tech-12-quora-qa-structured-content"
+    },
     {
       "title": "Reddit 被 AI 引用：UGC 长尾 GEO 案例",
       "date": "2026.12.25",

@@ -131,8 +131,8 @@
       "angle": "一个问题对应一个页面，答案排序机制提供了质量信号，格式几乎不用改造就能被引用。",
       "seo_query": "问答内容 被 AI 引用",
       "geo_hook": "把「问题—答案—依据」结构迁移到独立站文章的做法清单。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-12-quora-qa-structured-content/"
     },
     {
       "slug": "case-tech-13-llms-txt-ai-crawlers",

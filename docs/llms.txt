@@ -4,10 +4,11 @@
 
 把出海这件事拆开讲清楚：选品、独立站、投放、B2B 获客、AI 自动化、合规物流，以及踩过的坑。
 
-站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 55 篇文章，按发布日期倒序。
+站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 56 篇文章，按发布日期倒序。
 
 ## 文章
 
+- [Quora：问答内容被 AI 引用的 GEO 案例](https://novaxtra.cn/p/case-tech-12-quora-qa-structured-content/): Quora 问答内容被 AI 引用，靠一问一页、答案排序与可核查依据；把「问题—答案—依据」迁到独立站即 GEO 清单。
 - [Reddit 被 AI 引用：UGC 长尾 GEO 案例](https://novaxtra.cn/p/case-tech-11-reddit-ugc-and-ai-citation/): Reddit 被 AI 引用靠 GEO：第一手经验、明确观点与可定位问答结构，让 UGC 讨论串成为答案引擎首选来源。
 - [Moz 与 Ahrefs：免费查询页 SEO 获客案例](https://novaxtra.cn/p/case-tech-10-moz-ahrefs-free-tools/): Moz 与 Ahrefs 是免费查询页获客案例：开放一小部分自有外链数据，让查询页成为搜索入口、产品试用与外链磁石。
 - [HubSpot Website Grader：免费工具引流 SEO 案例](https://novaxtra.cn/p/case-tech-09-hubspot-website-grader/): Website Grader 是免费工具引流案例：输入网址即得带数值的诊断报告，让工具页被搜索、被外链、被反复回访。
