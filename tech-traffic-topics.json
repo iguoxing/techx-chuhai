@@ -142,8 +142,8 @@
       "angle": "从 robots.txt、sitemap.xml 到 llms.txt 的演进，讲清「给爬虫看什么」这个技术动作。",
       "seo_query": "llms.txt 是什么 有什么用",
       "geo_hook": "GEO 技术清单主线：机器可读入口、稳定 URL、纯文本摘要、更新时间。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-13-llms-txt-ai-crawlers/"
     },
     {
       "slug": "case-tech-14-geo-research-princeton",

@@ -143,6 +143,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 
 ### AI 自动化
 
+- **2026.12.28** [llms.txt 是什么：AI 爬虫读懂站点的入口案例](posts/2026-12-28-case-tech-13-llms-txt-ai-crawlers.md) — llms.txt 是站点精选导读而非排名信号；机器可读入口、稳定 URL、纯文本摘要与更新时间才是 GEO 底座。
 - **2026.11.21** [AI 自动化别一上来就搭系统，先找那 20 分钟](posts/2026-11-21-ai-automation-checklist.md) — 判断一件事该不该自动化，只需要三个数字：频率、单次耗时、判断是否可标准化。算完再动手。
 
 ### 复盘与案例
@@ -204,7 +205,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 - **2026.11.22** [案例 19｜Spotify：每周给你一个回来的理由](posts/2026-11-22-case-19-spotify-discover-weekly-retention.md) — Discover Weekly 不是功能点缀，而是留存基础设施；Wrapped 把用户数据变成可分享的社交内容，增长于是自己…
 - **2026.11.22** [案例 20｜GitHub：开发者的个人账号，就是最好的获客入口](posts/2026-11-22-case-20-github-developer-network-flywheel.md) — 免费公共仓库 + 协作机制 + 开源沉淀，让每个开发者的日常使用都变成一次产品传播——最难复制的护城河是社区。
 
-> 共 56 篇 · 最近更新 2026.12.26 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
+> 共 57 篇 · 最近更新 2026.12.28 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
 <!-- POSTS:END -->
 
 ## 授权

@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-26T13:15:16",
-  "updated": "2026-12-26",
-  "total": 56,
+  "generated_at": "2026-12-28T15:21:55",
+  "updated": "2026-12-28",
+  "total": 57,
   "categories": [
     {
       "name": "选品与市场",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI 自动化",
-      "count": 1
+      "count": 2
     },
     {
       "name": "合规与物流",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 32
+      "count": 33
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 12
+      "count": 13
     },
     {
       "name": "SEO",
-      "count": 12
+      "count": 13
     },
     {
       "name": "PLG",
@@ -153,6 +153,10 @@
       "count": 1
     },
     {
+      "name": "AI爬虫",
+      "count": 1
+    },
+    {
       "name": "Ahrefs",
       "count": 1
     },
@@ -230,6 +234,10 @@
     },
     {
       "name": "freemium",
+      "count": 1
+    },
+    {
+      "name": "llms.txt",
       "count": 1
     },
     {
@@ -345,6 +353,10 @@
       "count": 1
     },
     {
+      "name": "机器可读",
+      "count": 1
+    },
+    {
       "name": "海关数据",
       "count": 1
     },
@@ -394,6 +406,29 @@
     }
   ],
   "posts": [
+    {
+      "title": "llms.txt 是什么：AI 爬虫读懂站点的入口案例",
+      "date": "2026.12.28",
+      "date_iso": "2026-12-28",
+      "category": "AI 自动化",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "llms.txt",
+        "AI爬虫",
+        "机器可读"
+      ],
+      "summary": "llms.txt 是站点精选导读而非排名信号；机器可读入口、稳定 URL、纯文本摘要与更新时间才是 GEO 底座。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-13-llms-txt-ai-crawlers/",
+      "reading_time": 11,
+      "word_count": 3995,
+      "filename": "2026-12-28-case-tech-13-llms-txt-ai-crawlers.md",
+      "slug": "case-tech-13-llms-txt-ai-crawlers"
+    },
     {
       "title": "Quora：问答内容被 AI 引用的 GEO 案例",
       "date": "2026.12.26",
