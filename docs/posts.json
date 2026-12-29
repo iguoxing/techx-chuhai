@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-28T07:22:46",
-  "updated": "2026-12-28",
-  "total": 57,
+  "generated_at": "2026-12-29T09:46:15",
+  "updated": "2026-12-29",
+  "total": 58,
   "categories": [
     {
       "name": "选品与市场",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI 自动化",
-      "count": 2
+      "count": 3
     },
     {
       "name": "合规与物流",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 33
+      "count": 34
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 13
+      "count": 14
     },
     {
       "name": "SEO",
-      "count": 13
+      "count": 14
     },
     {
       "name": "PLG",
@@ -325,6 +325,10 @@
       "count": 1
     },
     {
+      "name": "引用率",
+      "count": 1
+    },
+    {
       "name": "投放",
       "count": 1
     },
@@ -369,6 +373,14 @@
       "count": 1
     },
     {
+      "name": "生成式引擎优化",
+      "count": 1
+    },
+    {
+      "name": "研究结论",
+      "count": 1
+    },
+    {
       "name": "答案引擎",
       "count": 1
     },
@@ -406,6 +418,29 @@
     }
   ],
   "posts": [
+    {
+      "title": "普林斯顿 GEO 论文：生成式引擎优化怎么做",
+      "date": "2026.12.29",
+      "date_iso": "2026-12-29",
+      "category": "AI 自动化",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "生成式引擎优化",
+        "引用率",
+        "研究结论"
+      ],
+      "summary": "GEO 生成式引擎优化怎么做：普林斯顿 KDD 2024 论文验证加引用、加统计、结论前置提升可见度，关键词堆砌无效。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-14-geo-research-princeton/",
+      "reading_time": 10,
+      "word_count": 3624,
+      "filename": "2026-12-29-case-tech-14-geo-research-princeton.md",
+      "slug": "case-tech-14-geo-research-princeton"
+    },
     {
       "title": "llms.txt 是什么：AI 爬虫读懂站点的入口案例",
       "date": "2026.12.28",
