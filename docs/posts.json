@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-29T01:47:16",
-  "updated": "2026-12-29",
-  "total": 58,
+  "generated_at": "2026-12-30T13:05:46",
+  "updated": "2026-12-30",
+  "total": 59,
   "categories": [
     {
       "name": "选品与市场",
@@ -16,7 +16,7 @@
     },
     {
       "name": "独立站与建站",
-      "count": 0
+      "count": 1
     },
     {
       "name": "流量与投放",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 34
+      "count": 35
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 14
+      "count": 15
     },
     {
       "name": "SEO",
-      "count": 14
+      "count": 15
     },
     {
       "name": "PLG",
@@ -237,6 +237,10 @@
       "count": 1
     },
     {
+      "name": "hreflang",
+      "count": 1
+    },
+    {
       "name": "llms.txt",
       "count": 1
     },
@@ -289,11 +293,19 @@
       "count": 1
     },
     {
+      "name": "国际化SEO",
+      "count": 1
+    },
+    {
       "name": "复盘",
       "count": 1
     },
     {
       "name": "外链数据",
+      "count": 1
+    },
+    {
+      "name": "多语言",
       "count": 1
     },
     {
@@ -418,6 +430,29 @@
     }
   ],
   "posts": [
+    {
+      "title": "hreflang 怎么用：多语言 SEO 的技术开关案例",
+      "date": "2026.12.30",
+      "date_iso": "2026-12-30",
+      "category": "独立站与建站",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "hreflang",
+        "多语言",
+        "国际化SEO"
+      ],
+      "summary": "hreflang 怎么用：双向回指、自引用、合法 ISO 码与 x-default 回退，是多语言 SEO 的技术底座。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-15-hreflang-i18n-seo/",
+      "reading_time": 11,
+      "word_count": 3998,
+      "filename": "2026-12-30-case-tech-15-hreflang-i18n-seo.md",
+      "slug": "case-tech-15-hreflang-i18n-seo"
+    },
     {
       "title": "普林斯顿 GEO 论文：生成式引擎优化怎么做",
       "date": "2026.12.29",

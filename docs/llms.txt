@@ -4,10 +4,11 @@
 
 把出海这件事拆开讲清楚：选品、独立站、投放、B2B 获客、AI 自动化、合规物流，以及踩过的坑。
 
-站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 58 篇文章，按发布日期倒序。
+站点：https://novaxtra.cn/ ｜ 内容许可：CC BY-NC-SA 4.0 ｜ 共 59 篇文章，按发布日期倒序。
 
 ## 文章
 
+- [hreflang 怎么用：多语言 SEO 的技术开关案例](https://novaxtra.cn/p/case-tech-15-hreflang-i18n-seo/): hreflang 怎么用：双向回指、自引用、合法 ISO 码与 x-default 回退，是多语言 SEO 的技术底座。
 - [普林斯顿 GEO 论文：生成式引擎优化怎么做](https://novaxtra.cn/p/case-tech-14-geo-research-princeton/): GEO 生成式引擎优化怎么做：普林斯顿 KDD 2024 论文验证加引用、加统计、结论前置提升可见度，关键词堆砌无效。
 - [llms.txt 是什么：AI 爬虫读懂站点的入口案例](https://novaxtra.cn/p/case-tech-13-llms-txt-ai-crawlers/): llms.txt 是站点精选导读而非排名信号；机器可读入口、稳定 URL、纯文本摘要与更新时间才是 GEO 底座。
 - [Quora：问答内容被 AI 引用的 GEO 案例](https://novaxtra.cn/p/case-tech-12-quora-qa-structured-content/): Quora 问答内容被 AI 引用，靠一问一页、答案排序与可核查依据；把「问题—答案—依据」迁到独立站即 GEO 清单。
