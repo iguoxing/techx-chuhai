@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-30T05:06:40",
-  "updated": "2026-12-30",
-  "total": 59,
+  "generated_at": "2026-12-31T13:32:43",
+  "updated": "2026-12-31",
+  "total": 60,
   "categories": [
     {
       "name": "选品与市场",
@@ -16,7 +16,7 @@
     },
     {
       "name": "独立站与建站",
-      "count": 1
+      "count": 2
     },
     {
       "name": "流量与投放",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 35
+      "count": 36
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 15
+      "count": 16
     },
     {
       "name": "SEO",
-      "count": 15
+      "count": 16
     },
     {
       "name": "PLG",
@@ -233,6 +233,10 @@
       "count": 1
     },
     {
+      "name": "canonical",
+      "count": 1
+    },
+    {
       "name": "freemium",
       "count": 1
     },
@@ -341,6 +345,10 @@
       "count": 1
     },
     {
+      "name": "技术SEO",
+      "count": 1
+    },
+    {
       "name": "投放",
       "count": 1
     },
@@ -425,11 +433,38 @@
       "count": 1
     },
     {
+      "name": "重复内容",
+      "count": 1
+    },
+    {
       "name": "问答结构",
       "count": 1
     }
   ],
   "posts": [
+    {
+      "title": "canonical 标签作用：重复内容 SEO 修复案例",
+      "date": "2026.12.31",
+      "date_iso": "2026-12-31",
+      "category": "独立站与建站",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "canonical",
+        "重复内容",
+        "技术SEO"
+      ],
+      "summary": "canonical 标签作用是把重复 URL 信号合并到首选版本；自引用与绝对地址，是技术 SEO 的流量修复底线。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-16-canonical-duplicate-content/",
+      "reading_time": 11,
+      "word_count": 3750,
+      "filename": "2026-12-31-case-tech-16-canonical-duplicate-content.md",
+      "slug": "case-tech-16-canonical-duplicate-content"
+    },
     {
       "title": "hreflang 怎么用：多语言 SEO 的技术开关案例",
       "date": "2026.12.30",

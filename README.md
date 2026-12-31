@@ -133,6 +133,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 
 ### 独立站与建站
 
+- **2026.12.31** [canonical 标签作用：重复内容 SEO 修复案例](posts/2026-12-31-case-tech-16-canonical-duplicate-content.md) — canonical 标签作用是把重复 URL 信号合并到首选版本；自引用与绝对地址，是技术 SEO 的流量修复底线。
 - **2026.12.30** [hreflang 怎么用：多语言 SEO 的技术开关案例](posts/2026-12-30-case-tech-15-hreflang-i18n-seo.md) — hreflang 怎么用：双向回指、自引用、合法 ISO 码与 x-default 回退，是多语言 SEO 的技术底座。
 
 ### 流量与投放
@@ -210,7 +211,7 @@ push 后 Actions 自动构建，约 1 分钟网站更新。细节看 [CONTRIBUTI
 - **2026.11.22** [案例 19｜Spotify：每周给你一个回来的理由](posts/2026-11-22-case-19-spotify-discover-weekly-retention.md) — Discover Weekly 不是功能点缀，而是留存基础设施；Wrapped 把用户数据变成可分享的社交内容，增长于是自己…
 - **2026.11.22** [案例 20｜GitHub：开发者的个人账号，就是最好的获客入口](posts/2026-11-22-case-20-github-developer-network-flywheel.md) — 免费公共仓库 + 协作机制 + 开源沉淀，让每个开发者的日常使用都变成一次产品传播——最难复制的护城河是社区。
 
-> 共 59 篇 · 最近更新 2026.12.30 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
+> 共 60 篇 · 最近更新 2026.12.31 · 本区块由 `scripts/build.py` 自动生成，请勿手动编辑
 <!-- POSTS:END -->
 
 ## 授权

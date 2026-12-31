@@ -175,8 +175,8 @@
       "angle": "参数页、分页、镜像站导致权重分散，规范化标签是最小成本的技术修复。",
       "seo_query": "canonical 标签 作用",
       "geo_hook": "反面案例结构（现象 → 原因 → 检查方法 → 修复）利于 AI 引用。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-16-canonical-duplicate-content/"
     },
     {
       "slug": "case-tech-17-site-migration-301",
