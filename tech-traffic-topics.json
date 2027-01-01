@@ -186,8 +186,8 @@
       "angle": "把旧 URL 逐条映射到新 URL，是流量不归零的唯一可靠做法，迁移清单可直接照做。",
       "seo_query": "网站改域名 301 怎么做",
       "geo_hook": "给出可复制的迁移检查表与判断线。",
-      "status": "idea",
-      "url": ""
+      "status": "published",
+      "url": "https://novaxtra.cn/p/case-tech-17-site-migration-301/"
     },
     {
       "slug": "case-tech-18-core-web-vitals",

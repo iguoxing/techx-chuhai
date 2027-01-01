@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2026-12-31T05:33:49",
-  "updated": "2026-12-31",
-  "total": 60,
+  "generated_at": "2027-01-01T08:38:07",
+  "updated": "2027-01-01",
+  "total": 61,
   "categories": [
     {
       "name": "选品与市场",
@@ -16,7 +16,7 @@
     },
     {
       "name": "独立站与建站",
-      "count": 2
+      "count": 3
     },
     {
       "name": "流量与投放",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 36
+      "count": 37
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 16
+      "count": 17
     },
     {
       "name": "SEO",
-      "count": 16
+      "count": 17
     },
     {
       "name": "PLG",
@@ -113,6 +113,10 @@
       "count": 2
     },
     {
+      "name": "技术SEO",
+      "count": 2
+    },
+    {
       "name": "渠道",
       "count": 2
     },
@@ -139,6 +143,10 @@
     {
       "name": "验证",
       "count": 2
+    },
+    {
+      "name": "301重定向",
+      "count": 1
     },
     {
       "name": "A/B测试",
@@ -301,6 +309,10 @@
       "count": 1
     },
     {
+      "name": "域名迁移",
+      "count": 1
+    },
+    {
       "name": "复盘",
       "count": 1
     },
@@ -342,10 +354,6 @@
     },
     {
       "name": "引用率",
-      "count": 1
-    },
-    {
-      "name": "技术SEO",
       "count": 1
     },
     {
@@ -442,6 +450,29 @@
     }
   ],
   "posts": [
+    {
+      "title": "网站改域名 301 怎么做：Moz 域名迁移案例",
+      "date": "2027.01.01",
+      "date_iso": "2027-01-01",
+      "category": "独立站与建站",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "301重定向",
+        "域名迁移",
+        "技术SEO"
+      ],
+      "summary": "网站改域名 301 怎么做：旧 URL 逐条映射、重定向留满一年；Moz 案例显示搜索访问短期下滑后回升。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-17-site-migration-301/",
+      "reading_time": 10,
+      "word_count": 3478,
+      "filename": "2027-01-01-case-tech-17-site-migration-301.md",
+      "slug": "case-tech-17-site-migration-301"
+    },
     {
       "title": "canonical 标签作用：重复内容 SEO 修复案例",
       "date": "2026.12.31",
