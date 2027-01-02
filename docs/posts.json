@@ -6,9 +6,9 @@
     "author": "TechX 出海实验室",
     "base_url": "https://novaxtra.cn/"
   },
-  "generated_at": "2027-01-01T00:38:54",
-  "updated": "2027-01-01",
-  "total": 61,
+  "generated_at": "2027-01-02T12:50:52",
+  "updated": "2027-01-02",
+  "total": 62,
   "categories": [
     {
       "name": "选品与市场",
@@ -16,7 +16,7 @@
     },
     {
       "name": "独立站与建站",
-      "count": 3
+      "count": 4
     },
     {
       "name": "流量与投放",
@@ -54,7 +54,7 @@
     },
     {
       "name": "案例分析",
-      "count": 37
+      "count": 38
     },
     {
       "name": "精读笔记",
@@ -62,11 +62,11 @@
     },
     {
       "name": "GEO",
-      "count": 17
+      "count": 18
     },
     {
       "name": "SEO",
-      "count": 17
+      "count": 18
     },
     {
       "name": "PLG",
@@ -97,6 +97,10 @@
       "count": 3
     },
     {
+      "name": "技术SEO",
+      "count": 3
+    },
+    {
       "name": "指标",
       "count": 3
     },
@@ -110,10 +114,6 @@
     },
     {
       "name": "免费工具",
-      "count": 2
-    },
-    {
-      "name": "技术SEO",
       "count": 2
     },
     {
@@ -174,6 +174,10 @@
     },
     {
       "name": "B2B获客",
+      "count": 1
+    },
+    {
+      "name": "Core Web Vitals",
       "count": 1
     },
     {
@@ -447,9 +451,36 @@
     {
       "name": "问答结构",
       "count": 1
+    },
+    {
+      "name": "页面性能",
+      "count": 1
     }
   ],
   "posts": [
+    {
+      "title": "Core Web Vitals 对 SEO 影响：Vodafone 性能案例",
+      "date": "2027.01.02",
+      "date_iso": "2027-01-02",
+      "category": "独立站与建站",
+      "tags": [
+        "SEO",
+        "GEO",
+        "案例分析",
+        "Core Web Vitals",
+        "页面性能",
+        "技术SEO"
+      ],
+      "summary": "Core Web Vitals 对 SEO 影响：达标是门槛不是杠杆；Vodafone 修 LCP 后销售额增 8%。",
+      "author": "赵国星",
+      "cover": "",
+      "lang": "zh-CN",
+      "url": "p/case-tech-18-core-web-vitals/",
+      "reading_time": 11,
+      "word_count": 3941,
+      "filename": "2027-01-02-case-tech-18-core-web-vitals.md",
+      "slug": "case-tech-18-core-web-vitals"
+    },
     {
       "title": "网站改域名 301 怎么做：Moz 域名迁移案例",
       "date": "2027.01.01",
